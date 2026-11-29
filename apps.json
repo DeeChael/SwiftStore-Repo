@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:39:47Z",
+  "updated_at": "2026-11-29T17:43:02Z",
   "apps": [
     {
       "id": "aidoku",
@@ -111,8 +111,8 @@
       ],
       "ai-assisted": false,
       "repo": "https://github.com/minh-ton/reynard-browser",
-      "latest-version": "0.23.1",
-      "latest-release-version": "0.23.1",
+      "latest-version": "0.23.3",
+      "latest-release-version": "0.23.3",
       "sources": []
     },
     {
