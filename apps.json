@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:59:57Z",
+  "updated_at": "2026-11-30T21:17:51Z",
   "apps": [
     {
       "id": "aidoku",
@@ -10,8 +10,8 @@
       ],
       "ai-assisted": false,
       "repo": "https://github.com/Aidoku/Aidoku",
-      "latest-version": "v0.9-4",
-      "latest-release-version": "v0.9-4",
+      "latest-version": "v0.9.1",
+      "latest-release-version": "v0.9.1",
       "sources": []
     },
     {
