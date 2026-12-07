@@ -9,6 +9,13 @@
   "repo": "https://github.com/minh-ton/reynard-browser",
   "versions": [
     {
+      "name": "0.24.3",
+      "size": 115436079,
+      "created_at": "2026-12-06T18:18:28Z",
+      "url": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+      "prerelease": false
+    },
+    {
       "name": "0.24.2",
       "size": 115436884,
       "created_at": "2026-12-06T09:11:34Z",
