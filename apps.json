@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:40:24Z",
+  "updated_at": "2026-12-17T02:17:44Z",
   "apps": [
     {
       "id": "aidoku",
@@ -38,8 +38,8 @@
       ],
       "ai-assisted": true,
       "repo": "https://github.com/DeeChael/lanlu-iOS",
-      "latest-version": "v1.0.0",
-      "latest-release-version": "v1.0.0",
+      "latest-version": null,
+      "latest-release-version": null,
       "sources": []
     },
     {
