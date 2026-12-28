@@ -9,6 +9,20 @@
   "repo": "https://github.com/BPTPW/PiliPod",
   "versions": [
     {
+      "name": "0.4.3",
+      "size": 17788257,
+      "created_at": "2026-12-28T01:43:06Z",
+      "url": "https://github.com/BPTPW/PiliPod/releases/download/0.4.3/PiliPod.0.4.3%2B505.ipa",
+      "prerelease": false
+    },
+    {
+      "name": "0.4.2",
+      "size": 11564956,
+      "created_at": "2026-12-28T00:52:51Z",
+      "url": "https://github.com/BPTPW/PiliPod/releases/download/0.4.2/PiliPod.0.4.2%2B490.ipa",
+      "prerelease": false
+    },
+    {
       "name": "0.4.1",
       "size": 8930181,
       "created_at": "2026-12-15T15:08:15Z",

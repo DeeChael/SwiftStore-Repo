@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:43:55Z",
+  "updated_at": "2026-12-28T06:05:11Z",
   "apps": [
     {
       "id": "aidoku",
@@ -77,8 +77,8 @@
       ],
       "ai-assisted": false,
       "repo": "https://github.com/BPTPW/PiliPod",
-      "latest-version": "0.4.1",
-      "latest-release-version": "0.4.1",
+      "latest-version": "0.4.3",
+      "latest-release-version": "0.4.3",
       "sources": [
         {
           "id": "deechael",
